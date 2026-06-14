@@ -12,7 +12,6 @@ import org.springframework.stereotype.Service;
 import com.bank.entities.User;
 import com.bank.repositories.UserRepo;
 
-import lombok.var;
 
 @Service
 public class CustomUserDetailsService implements UserDetailsService{
